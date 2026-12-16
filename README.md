@@ -1,2 +1,2 @@
 # RoboSoccer
-I created this repo for saving progession of Robo Soccer.
+I created this repo for saving the progess of Robo Soccer.
